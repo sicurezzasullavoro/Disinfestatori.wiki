@@ -1,0 +1,12 @@
+Pubblicata la nuova norma UNI EN 16636:2015 sui servizi di disinfestazione “Servizi di gestione e controllo delle infestazioni (pest management) – Requisiti e competenze” descrive i requisiti dei servizi professionali per la gestione e il controllo dei parassiti.
+La norma contiene requisiti e una guida per i fornitori su come assicurare che i servizi di disinfestazione da loro offerti siano di alto livello sia dal punto di vista professionale sia qualitativo, in quanto vengono svolti minimizzando i rischi per la salute umana e per l’ambiente e stabilendo un rapporto chiaro con il cliente in merito al contenuto e all’efficacia attesa del servizio.
+Durante la stesura della norma sono stati presi in considerazione sia gli aspetti ambientali sia quelli relativi alla salute in modo da minimizzare qualsiasi possibile impatto negativo. La norma stabilisce inoltre le competenze richieste per i differenti ruoli (personale amministrativo, addetti alle vendite, responsabili tecnici, ecc.) coinvolti nella fornitura di questi servizi.
+La presente norma non si applica ai servizi forniti nelle seguenti aree:
+la protezione delle culture;
+la pulizia e la disinfezione ordinaria associata a regolari contratti di servizi per la pulizia.
+Ci sono voluti più di quattro anni per la realizzazione di questo progetto che è stato messo a punto in sede europea dal comitato CEN/TC 404 con la collaborazione di CEPA (Confederazione Europea delle Associazioni di Pest Control) e con la partecipazione di Eurogroup for Animals che si occupa di benessere degli animali a livello europeo. Alla fine si è giunti alla definizione di uno standard condiviso che sarà di riferimento per tutti coloro che, indipendentemente dalla dimensione e dalla forma societaria, operano in questo settore.
+La norma EN 16636 sarà adottata a livello nazionale da 33 paesi europei entro il termine massimo della fine di settembre 2015 (in Italia è già stata adottata dall’UNI).
+Essa sostituirà le norme sul pest management precedentemente pubblicate.
+Uni EN 16636 : 2015
+“Servizi di gestione e controllo delle infestazioni (pest management) – Requisiti e competenze” che descrive i requisiti dei servizi professionali per la gestione e il controllo dei parassiti.
+Webs: [http://www.sistemieconsulenze.it/uni-16636-pest-management/](http://www.sistemieconsulenze.it/uni-16636-pest-management/)
